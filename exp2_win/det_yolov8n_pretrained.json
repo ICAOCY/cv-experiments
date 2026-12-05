@@ -1,0 +1,10 @@
+{
+  "name": "yolov8n_pretrained",
+  "weights": "yolov8n.pt",
+  "epochs": 40,
+  "imgsz": 256,
+  "mAP50": 0.9355909369132401,
+  "mAP50_95": 0.7540318360021823,
+  "precision": 0.9046852400980703,
+  "recall": 0.9491748965554807
+}

@@ -1,0 +1,81 @@
+{
+  "step1_color": {
+    "shape": [
+      512,
+      512,
+      3
+    ],
+    "mean_RGB": [
+      179.73030471801758,
+      99.56269836425781,
+      105.39899063110352
+    ],
+    "std_RGB": [
+      49.01569488056406,
+      52.8734582803278,
+      33.74205485167219
+    ],
+    "corr_RG": 0.8839167412087628,
+    "corr_RB": 0.6951374708393014,
+    "corr_GB": 0.9181659097903783
+  },
+  "step2_filter_psnr": {
+    "Original": {
+      "Mean k=5": 29.521,
+      "Gaussian k=5 s=1.5": 31.113,
+      "Median k=5": 31.228
+    },
+    "Gaussian noise s=20": {
+      "Mean k=5": 28.615,
+      "Gaussian k=5 s=1.5": 29.623,
+      "Median k=5": 28.889
+    },
+    "Salt&Pepper 5%": {
+      "Mean k=5": 27.322,
+      "Gaussian k=5 s=1.5": 27.852,
+      "Median k=5": 30.995
+    }
+  },
+  "step2_edges": {
+    "sobel_mag_nonzero_ratio": 0.39951324462890625,
+    "laplacian_nonzero_ratio": 0.12091827392578125,
+    "canny_50_100_pixels": 14334,
+    "canny_100_200_pixels": 6882,
+    "canny_30_30_pixels": 23921
+  },
+  "step3_hist": {
+    "manual_vs_cv_max_abs_diff": 0,
+    "std_before": 47.899618515551616,
+    "std_after": 73.60145463514742,
+    "entropy_before": 7.450504286488056,
+    "entropy_after": 7.3497771402457985
+  },
+  "step4_features": {
+    "harris_counts": {
+      "thr=0.001,k=0.04": 289,
+      "thr=0.01,k=0.04": 137,
+      "thr=0.01,k=0.15": 92,
+      "shi_tomasi_500": 500
+    },
+    "sift_kp": 1111,
+    "sift_dim": 128,
+    "sift_time_ms": 45.4,
+    "orb_kp": 1000,
+    "orb_dim": 32,
+    "orb_time_ms": 7.2,
+    "matching": {
+      "SIFT + ratio 0.75": {
+        "good_matches": 686,
+        "ransac_inliers": 676,
+        "inlier_ratio": 0.985,
+        "alignment_MAE": 2.38
+      },
+      "ORB + ratio 0.75": {
+        "good_matches": 596,
+        "ransac_inliers": 589,
+        "inlier_ratio": 0.988,
+        "alignment_MAE": 3.76
+      }
+    }
+  }
+}
